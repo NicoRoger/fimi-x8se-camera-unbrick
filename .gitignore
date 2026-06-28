@@ -1,0 +1,14 @@
+# Firmware files (large, copyrighted — do not commit)
+*.elf
+*.e2b
+*.bin.bak
+
+# Tool installers
+*.exe
+*.7z
+*.zip
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
